@@ -1,0 +1,13 @@
+{
+  "name": "the-legend-games-comments",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "the-legend-games-comments",
+      "database_id": "e69e3ac9-bdac-4867-98ba-a6ef4a995727"
+    }
+  ]
+}
